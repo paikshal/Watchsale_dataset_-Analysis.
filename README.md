@@ -21,23 +21,26 @@ Humne 6000+ customers ka data study kiya aur ye patterns mile:
 ---
 
 ## 3. Solution Approach (Humne Kaise Solve Kiya?)
-Humne **Machine Learning** ka use kiya, specifically **Logistic Regression** model.
-
-**Ye kya karta hai?**
-- Ye model har customer ko ek **Score (0 se 1)** deta hai.
-- **Score 0.9:** Bahut high chance hai ki ye banda khareedega.
-- **Score 0.1:** Bahut kam chance hai.
-
-Isse hum customers ki **Ranking** kar sakte hain.
+Humne 3 alag-alag **Machine Learning Models** try kiye:
+1.  **Logistic Regression** (Basic & Interpretatble)
+2.  **Random Forest** (Complex & Precise)
+3.  **Gradient Boosting** (High Performance & Recall)
 
 ---
 
 ## 4. Model Performance (Result Kaisa Raha?)
-Model ne bahut achha perform kiya:
+Sabse zaroori metric **Recall** (Asli Buyers ko dhoondhne ki taqat) tha.
 
-- **Accuracy:** **~85%** (Matlab 100 mein se 85 baar model sahi bhavishyavani karta hai).
-- **Reliability (ROC Score):** **77%** (Model "Buyer" aur "Non-Buyer" mein fark kar pa raha hai).
-- **Lift:** Agar hum model ki help se **Top 20%** customers ko target karein, to hum **60-70% asli buyers** ko pakad lenge. (Bina model ke sirf 20% hi milte).
+| Model | Accuracy (Overall Sahi Jawaab) | Recall (Buyers Detected) | Verdict |
+| :--- | :--- | :--- | :--- |
+| **Random Forest** | 84.5% | 12% | Bahut kam buyers pakde ❌ |
+| **Logistic Regression** | 85.0% | 24% | Thik tha, par improvement chahiye |
+| **Gradient Boosting** | **87.0%** | **44%** | **Winner! Champion Model** 🏆 |
+
+**Kyun Gradient Boosting Jeeta?**
+- Isne Logistic Regression se **Double Buyers** ko identify kiya.
+- Iska **Accuracy (87%)** bhi sabse zyada hai.
+- Ye **Complex Patterns** (Age + Gender + Region ka combination) ko samajhne mein maahir hai.
 
 ---
 
@@ -45,12 +48,12 @@ Model ne bahut achha perform kiya:
 - **Cost to Contact:** $1.8
 - **Profit per Watch:** $112
 
-**Recommendation:**
-Model ke hisaab se hamein **Top 50-60% customers** ko message bhejna chahiye.
-- Isse hum **Maximum Profit** kama payenge.
-- Jo log bilkul interest nahi rakhte (Bottom 40%), un par paisa waste nahi hoga.
+**Recommendation with New Model:**
+Gradient Boosting ki wajah se ab hum **Top 50-60% customers** ko aur confident hoke target kar sakte hain.
+- **Profit Increase:** Purane model se zyada buyers milenge, matlab zyada sales.
+- **Waste Reduction:** Galat logon ko target karne ka risk kam ho gaya.
 
 ---
 
 ## 6. Conclusion
-Ye analysis proof karta hai ki **Data-Driven Marketing** se hum company ka revenue badha sakte hain aur marketing budget waste hone se bacha sakte hain.
+Ye analysis proof karta hai ki **Advanced Machine Learning (Gradient Boosting)** use karke hum company ka revenue badha sakte hain aur marketing budget waste hone se bacha sakte hain.

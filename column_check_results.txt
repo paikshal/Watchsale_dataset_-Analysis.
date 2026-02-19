@@ -1,0 +1,12 @@
+
+--- Specific Column Check ---
+[FOUND] Feedback1
+[FOUND] Feedback2
+[FOUND] Feedback3
+[FOUND] HomeOwn
+[FOUND] Last3MVisit
+[MISSING] Last6MVisit
+[FOUND] Last12MVisit
+[FOUND] LAST36MVISIT
+[FOUND] DemHouseholdIncome
+[FOUND] Last_transaction_Valcd
