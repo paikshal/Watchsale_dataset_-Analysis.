@@ -1,6 +1,6 @@
 # Smartwatch Buying Propensity Analysis ⌚📊
 
-## 1. Project Objective (Maqsad Kya Hai?)
+## 1. Project Objective 
 **Goal:** Company ek nayi Smartwatch launch kar rahi hai. Hamein pata lagana hai ki kaunse customers isse **khareedne mein sabse zyada interested** honge.
 
 **Kyun? (Why?)**
